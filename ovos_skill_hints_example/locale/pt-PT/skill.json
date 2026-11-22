@@ -1,6 +1,10 @@
 {
   "skill_id": "ovos-skill-hints-example.emkay-voice",
   "source": "https://github.com/emkay-voice/ovos-skill-hints-example",
+  "package_name": "ovos-skill-hints-example",
+  "pip_spec": "ovos-skill-hints-example",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
   "name": "Dicas",
   "description": "Quando ninguém te percebeu, sugere a frase que talvez querias dizer.",
   "examples": [
