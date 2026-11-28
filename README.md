@@ -33,13 +33,13 @@ Say something no skill understands, with a word it knows in it –
 
 This is a complete OpenVoiceOS skill – install it and it works – and an
 example to start your own from: *Use this template* on GitHub, or
-*Emkay: New skill* in VS Code ([Emkay Dev](https://dev.emkay.ai)), which
+*Emkay: New skill* in VS Code ([Emkay Code](https://dev.emkay.ai)), which
 gives it your own names. Made for [Emkay](https://emkay.ai), it runs on any
 OpenVoiceOS.
 
 ## Try it
 
-- **Emkay Dev (VS Code):** *Emkay: Run the skill in Emkay* (Ctrl+Alt+E) opens
+- **Emkay Code (VS Code):** *Emkay: Run the skill in Emkay* (Ctrl+Alt+E) opens
   Emkay next to your code and loads the skill; type under Emkay to talk to it.
   Every save loads it again. *Emkay: Test the skill* sends the golden
   utterances and shows ✓ / ✗ in the Testing view. Emkay's menu →
