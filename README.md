@@ -48,6 +48,10 @@ OpenVoiceOS.
   terminal, type to talk, `Ctrl+P` → *Test* runs the same golden utterances
   against a full OpenVoiceOS.
 - **pytest:** `pytest -q` – no OpenVoiceOS needed.
+- **The debugger (Codespaces, Dev Container):** set a breakpoint in the
+  skill, *Run and Debug* (F5) → **Debug the skill in OpenVoiceOS**, and say
+  a sentence in `ovos-tui`: it stops at the breakpoint. **Debug the tests**
+  does the same for pytest.
 
 When you make a repository from this template ("Use this template"), a
 small workflow renames the skill after your repository and then removes

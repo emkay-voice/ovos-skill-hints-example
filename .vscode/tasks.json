@@ -4,6 +4,10 @@
     { "label": "OVOS: talk and test (ovos-tui-client)", "type": "shell", "command": "ovos-tui",
       "presentation": { "panel": "dedicated", "focus": true }, "problemMatcher": [] },
     { "label": "OVOS: restart (after changing the skill)", "type": "shell", "command": "bash .devcontainer/ovos.sh restart", "problemMatcher": [] },
-    { "label": "Tests (pytest)", "type": "shell", "command": "pytest -q", "group": "test", "problemMatcher": [] }
+    { "label": "Tests (pytest)", "type": "shell", "command": "pytest -q", "group": "test", "problemMatcher": [] },
+    { "label": "OVOS: skills service to the debugger", "type": "shell", "command": "bash .devcontainer/ovos.sh debug",
+      "presentation": { "reveal": "silent" }, "problemMatcher": [] },
+    { "label": "OVOS: skills service back in the background", "type": "shell", "command": "bash .devcontainer/ovos.sh background",
+      "presentation": { "reveal": "silent" }, "problemMatcher": [] }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  // F5 (Run and Debug): stop in your skill's code with breakpoints.
+  // "Debug the skill in OpenVoiceOS" runs OpenVoiceOS' skills service under the
+  // debugger (in Codespaces or the Dev Container, where OpenVoiceOS is
+  // installed): set a breakpoint in __init__.py, say a sentence in ovos-tui
+  // (Terminal → Run Task → OVOS: talk and test), and it stops there. When you
+  // stop debugging, the skills service goes back to running in the background.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug the skill in OpenVoiceOS",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ovos_core",
+      "justMyCode": true,
+      "console": "integratedTerminal",
+      "preLaunchTask": "OVOS: skills service to the debugger",
+      "postDebugTask": "OVOS: skills service back in the background"
+    },
+    {
+      "name": "Debug the tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-q"],
+      "justMyCode": true,
+      "console": "integratedTerminal"
+    }
+  ]
+}
