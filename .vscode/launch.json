@@ -1,5 +1,8 @@
 {
   // F5 (Run and Debug): stop in your skill's code with breakpoints.
+  // "Debug the skill in Emkay" (Emkay Code): the skill as it runs in the Emkay
+  // panel – also in vscode.dev, in Chrome or Edge. Set a breakpoint, say the
+  // sentence to Emkay, and it stops there.
   // "Debug the skill in OpenVoiceOS" runs OpenVoiceOS' skills service under the
   // debugger (in Codespaces or the Dev Container, where OpenVoiceOS is
   // installed): set a breakpoint in __init__.py, say a sentence in ovos-tui
@@ -7,6 +10,11 @@
   // stop debugging, the skills service goes back to running in the background.
   "version": "0.2.0",
   "configurations": [
+    {
+      "name": "Debug the skill in Emkay",
+      "type": "emkay",
+      "request": "launch"
+    },
     {
       "name": "Debug the skill in OpenVoiceOS",
       "type": "debugpy",
