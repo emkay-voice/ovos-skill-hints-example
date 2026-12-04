@@ -26,6 +26,7 @@ test = ["pytest", "ovos-bus-client"]
 
 [project.urls]
 Homepage = "https://github.com/emkay-voice/ovos-skill-hints-example"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hints-example/main/icon.png"
 
 # how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
 [project.entry-points."opm.skill"]

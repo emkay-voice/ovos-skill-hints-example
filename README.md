@@ -1,4 +1,4 @@
-# Hints when nobody understood
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Hints when nobody understood
 
 Say something no skill understands, with a word it knows in it –
 **"um, the clock thing"** – and it suggests the sentence you may have meant:
@@ -71,3 +71,7 @@ store's nightly test does the rest – <https://dev.emkay.ai/#store>.
 
 More on writing skills:
 [the OpenVoiceOS technical manual](https://openvoiceos.github.io/ovos-technical-manual/).
+
+## License
+
+Apache-2.0

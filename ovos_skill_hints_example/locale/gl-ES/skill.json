@@ -16,5 +16,6 @@
     "hints",
     "help",
     "emkay"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hints-example/main/icon.png"
 }
